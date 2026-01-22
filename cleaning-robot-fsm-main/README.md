@@ -6,7 +6,7 @@ Nama Kelompok:
 1. Kevin invocavit (4222211009)
 2. Alexander Cang (4222201027)
 
-![Robot Cleaning](gazebo.png)
+![Robot Cleaning](docs/gazebo.png)
 
 ## 🎯 Features
 
